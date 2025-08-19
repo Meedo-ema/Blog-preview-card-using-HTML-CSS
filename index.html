@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontend Mentor | Blog preview card</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&display=swap');
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Figtree', sans-serif;
+      background-color: hsl(47, 88%, 63%);
+      color: black;
+      line-height: 1.6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 10px;
+    }
+
+    .container {
+      background-color: hsl(0, 0%, 100%);
+      width: 90%;
+      max-width: 350px;
+      border: 1px solid black;
+      border-radius: 12px;  
+      box-shadow: 5px 5px 0 black;  
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      padding: 20px;  
+      gap: 20px;
+      align-items: flex-start;  
+    }
+
+    .card {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;  *
+    }
+
+    .button {
+      background-color: hsl(47, 88%, 63%);
+      color: black;
+      font-size: 0.75rem;
+      font-weight: 850;
+      padding: 5px 12px;
+      border-radius: 4px;
+      cursor: default;
+      user-select: none;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      align-self: flex-start;
+    }
+
+    .pup {
+      font-size: 0.8rem;
+      color: hsl(0, 0%, 48%);
+      font-weight: 500;
+      letter-spacing: 0.03em;
+    }
+
+    .link {
+      font-weight: 850;
+      font-size: 1.3rem;
+      color: black;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .link:hover {
+      color: hsl(47, 88%, 63%);
+      text-decoration: none;
+    }
+
+    .description {
+      font-size: .9rem;  
+      color: hsl(0, 0%, 48%);
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 15px;  
+      width: 100%;
+    }
+
+    .profile-pic {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .profile-name {
+      font-weight: 850;
+      font-size: 1rem;
+      color: black;
+      user-select: none;
+    }
+
+    @media (max-width: 375px) {
+      body {
+        padding: 10px;
+      }
+      .container {
+        max-width: 100%;
+        border-radius: 10px;
+        box-shadow: 4px 4px 0 black;
+        padding: 15px;
+        gap: 16px;
+        align-items: flex-start;
+      }
+      .button {
+        font-size: 0.7rem;
+        padding: 4px 10px;
+      }
+      .link {
+        font-size: 1.1rem;
+      }
+      .profile-pic {
+        width: 36px;
+        height: 36px;
+      }
+    }
+
+    @media (min-width: 1440px) {
+      .container {
+        max-width: 400px;
+        border-radius: 14px;
+        box-shadow: 6px 6px 0 black;
+        padding: 24px;
+        gap: 24px;
+        align-items: flex-start;
+      }
+      .button {
+        font-size: 0.85rem;
+        padding: 7px 14px;
+      }
+      .link {
+        font-size: 1.5rem;
+      }
+      .profile-pic {
+        width: 48px;
+        height: 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <img class="card" src="assets/images/illustration-article.svg" alt="article illustration" />
+
+    <h2 class="button">Learning</h2>
+
+    <p class="pup">Published 21 Dec 2023</p>
+
+    <a class="link" href="#">HTML &amp; CSS foundations</a>
+
+    <p class="description">
+      These languages are the backbone of every website, defining structure, content, and presentation.
+    </p>
+
+    <div class="profile">
+      <img class="profile-pic" src="assets/images/image-avatar.webp" alt="Greg Hooper" />
+      <h2 class="profile-name">Greg Hooper</h2>
+    </div>
+    
+  </div>
+</body>
+</html>
